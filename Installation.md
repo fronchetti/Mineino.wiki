@@ -1,3 +1,3 @@
-## Installing the Mineino11:
+## Installing the Mineino:
 
 
